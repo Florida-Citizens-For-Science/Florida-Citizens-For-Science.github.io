@@ -338,6 +338,17 @@
         "description": "The review prepared a source-linked participation guide and revised opinion and social-message drafts for the November 20 proposed standards, preserving the preceding editions with their version dates. The official notice and hearing details were checked on December 3; the proposal was not treated as adopted.",
         "url": "/research/florida-science-standards-review/actions/"
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Event",
+        "name": "Reader summaries reframed against the adopted standards",
+        "startDate": "2026-12-03",
+        "description": "The review revised the landing-page summaries, opinion draft and social drafts to compare the November 20 proposal first with Florida’s 2008 standards. It preserved prior draft editions and labeled the October-only press brief as historical.",
+        "url": "/research/florida-science-standards-review/"
+      }
     }
   ],
   "dateBasis": "The project author confirms that work began on 2026-10-22. Subsequent research and publication milestones are based on report-stated cutoffs, explicit source-check dates, and dated repository commit history. The timeline does not capture every off-repository activity."

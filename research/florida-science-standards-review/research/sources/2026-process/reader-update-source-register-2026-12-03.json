@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-03",
-  "scope": "Sources added to the version-specific opinion and social-message drafts; neither is included in the benchmark graph.",
+  "scope": "Sources added to the version-specific opinion and social-message drafts; graph coverage remains as stated in the graph source notes.",
   "sources": [
     {
       "id": "branch_2026_nov20_science_revision",
@@ -24,6 +24,17 @@
       "sha256": null,
       "redistribution": "Link and brief description only; report not redistributed",
       "graph_status": "not indexed"
+    },
+    {
+      "id": "florida_sc912l151_2008",
+      "issuer": "Florida Department of Education / CPALMS",
+      "title": "Science benchmark SC.912.L.15.1: Diversity and Evolution of Living Organisms",
+      "published": "2008-02",
+      "url": "https://www.cpalms.org/Public/PreviewStandard/PrintStandard/1992",
+      "locator": "General Information: parent standard and benchmark SC.912.L.15.1",
+      "sha256": null,
+      "redistribution": "Link and brief description only; full source text not redistributed",
+      "graph_status": "This linked presentation is a citation to an existing adopted benchmark, not a new benchmark graph input."
     }
   ]
 }
