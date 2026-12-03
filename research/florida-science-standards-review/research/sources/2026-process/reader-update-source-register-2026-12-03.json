@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-03",
+  "scope": "Sources added to the version-specific opinion and social-message drafts; neither is included in the benchmark graph.",
+  "sources": [
+    {
+      "id": "branch_2026_nov20_science_revision",
+      "issuer": "National Center for Science Education",
+      "author": "Glenn Branch",
+      "title": "Evolution but not climate change added to Florida's proposed science standards",
+      "published": "2026-12-02",
+      "url": "https://ncse.ngo/evolution-not-climate-change-added-floridas-proposed-science-standards",
+      "locator": "Assessment of revised evolution benchmarks and remaining climate concerns",
+      "sha256": null,
+      "redistribution": "Link and brief description only; full text not redistributed",
+      "graph_status": "not indexed"
+    },
+    {
+      "id": "ipcc_2023_ar6_synthesis",
+      "issuer": "Intergovernmental Panel on Climate Change",
+      "title": "Climate Change 2023: Synthesis Report",
+      "published": "2023",
+      "url": "https://civil-protection-knowledge-network.europa.eu/system/files/2024-09/ipcc_ar6_syr_fullvolume.pdf",
+      "locator": "Summary for Policymakers, section A.1",
+      "sha256": null,
+      "redistribution": "Link and brief description only; report not redistributed",
+      "graph_status": "not indexed"
+    }
+  ]
+}

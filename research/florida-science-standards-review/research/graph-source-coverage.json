@@ -168,5 +168,6 @@
     "monitoringCheck2026-11-21": "The three monitored second-round grade-band PDF hashes matched the November 20 capture; their hashes also match the registered October 26 edition. The graph addendum was regenerated from its existing source registers with no output change. Online forms remain outside graph coverage; four form captures were incomplete, and the separately linked STARS and Table of Edits PDFs were inventory-only in the latest snapshot. See sources/2026-process/portal-comparison-2026-11-21.html.",
     "november20RuleStatus": "Checked 2026-11-25: FLRules Ref-20438 is published and under formal comment. The graph remains scoped through October 26; the November 20 comparison is in separate change registers, not graph nodes.",
     "monitoringCheck2026-11-28": "The three monitored second-round grade-band PDF hashes match the November 22 capture and the registered October 26 edition. The graph addendum was regenerated from its existing source registers with no output change. Forms remain outside graph coverage; 16 captures were incomplete, and separately linked STARS and Table of Edits PDFs were not fetched. See sources/2026-process/portal-comparison-2026-11-28.html."
-  }
+  },
+  "readerSources20261203": "The NCSE December 2 assessment and IPCC 2023 synthesis are linked from the reader drafts and listed in the December 3 source register. They are contextual sources and are not inputs to, or indexed in, the benchmark graph."
 }
