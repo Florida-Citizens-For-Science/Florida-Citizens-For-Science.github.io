@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Florida Science Standards Review Work Timeline",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-11-28",
   "about": "Dated public milestones in the independent review of Florida's proposed 2026 science standards.",
   "itemListElement": [
     {
@@ -315,6 +315,17 @@
         "description": "The review checked Florida Constitution Article I §24, Chapter 119, the Sunshine open-meetings statute, §1006.39, §119.084, Microdecisions v. Skinner, Georgia v. Public.Resource.Org, and Attorney General guidance. Public access and copying rights are broad, but §1006.39 may authorize rights in FDOE educational materials; its application to Ref-20438 remains unresolved. The DOCX has no express copyright notice. The site retains the official FLRules link and does not present the full text as cleared for unrestricted redistribution. The site update is recorded in commit 35340fc.",
         "url": "/research/florida-science-standards-review/research/redistribution-rights.html",
         "identifier": "35340fc"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Event",
+        "name": "November 28 portal and public-messaging check completed",
+        "startDate": "2026-11-28",
+        "description": "The source check compared the portal, tracked PDFs, and form captures with October 27 and November 22; the three second-round grade-band PDFs were unchanged from November 22, while 16 form captures were incomplete. A November 28 news report attributed a revision invitation to Commissioner Mack; the original post and its date were not independently verified. This is a research-check milestone, not a publication or adoption claim.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-comparison-2026-11-28.html"
       }
     }
   ],
