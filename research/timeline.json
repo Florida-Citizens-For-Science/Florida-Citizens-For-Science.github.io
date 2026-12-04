@@ -371,6 +371,17 @@
         "description": "The press brief compares the November 20 proposal with the 2008 standards, updates participation information, and preserves the October 26 draft edition.",
         "url": "/research/florida-science-standards-review/research/press-brief.html"
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Event",
+        "name": "Scientific-reasoning commentary and official records checked",
+        "startDate": "2026-12-04",
+        "description": "The evening review added a December 3 opinion on the October 26 scientific-thinking draft and checked the rule notice, board schedule and linked materials. The rule reference still listed the November 20 proposal.",
+        "url": "/research/florida-science-standards-review/research/public-notice-and-reactions.html"
+      }
     }
   ],
   "dateBasis": "The project author confirms that work began on 2026-10-22. Subsequent research and publication milestones are based on report-stated cutoffs, explicit source-check dates, and dated repository commit history. The timeline does not capture every off-repository activity."

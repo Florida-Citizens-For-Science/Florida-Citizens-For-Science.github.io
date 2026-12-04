@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "Evening source check; source is a citation, not a graph input.",
+  "sources": [
+    {
+      "id": "cusmariu_science_reasoning_20261203",
+      "issuer": "Arnold Cusmariu, American Thinker",
+      "title": "Getting it right in Florida K-12 science education",
+      "published": "2026-12-03",
+      "url": "https://www.americanthinker.com/blog/2026/12/getting-it-right-in-florida-k-12-science-education/",
+      "checked_on": "2026-12-04",
+      "locator": "Opinion essay on the October 26 Scientific Thinking and Reasoning Standards.",
+      "sha256": null,
+      "redistribution": "Link and bounded summary only",
+      "graph_status": "not indexed"
+    }
+  ]
+}
