@@ -669,6 +669,25 @@ def capture_form_with_playwright(
         }
 
 
+def capture_form_with_retry(key: str, url: str, timeout_ms: int, max_pages: int) -> dict[str, Any]:
+    """Retry transient loading/network failures without interacting with answers."""
+    retryable = {"incomplete_no_visible_content", "incomplete_capture_error", "incomplete_next_click_timeout", "incomplete_next_did_not_advance"}
+    attempts = []
+    candidates = []
+    for _ in range(3):
+        record = capture_form_with_playwright(key, url, timeout_ms, max_pages)
+        candidates.append(record)
+        attempts.append({"status": record.get("status"), "page_count": len(record.get("pages", [])),
+                         "error": record.get("error"), "notes": record.get("notes", [])})
+        if record.get("status") not in retryable:
+            break
+    # Never exchange a more complete partial capture for an empty retry.
+    complete = [item for item in candidates if str(item.get("status", "")).startswith("complete")]
+    result = complete[-1] if complete else max(candidates, key=lambda item: len(item.get("pages", [])))
+    result["capture_attempts"] = attempts
+    return result
+
+
 def latest_prior_snapshot(snapshots_dir: Path) -> tuple[Path | None, dict[str, Any] | None]:
     candidates = sorted(
         (p for p in snapshots_dir.iterdir() if p.is_dir() and (p / "manifest.json").is_file()),
@@ -960,7 +979,7 @@ def main() -> int:
             )
         for index, (key, form) in enumerate(sorted(form_candidates.items()), start=1):
             print(f"[{index}/{len(form_candidates)}] Form {key}", file=sys.stderr)
-            record = capture_form_with_playwright(
+            record = capture_form_with_retry(
                 key,
                 form["url"],
                 args.timeout * 1000,
@@ -999,7 +1018,8 @@ def main() -> int:
                 record["bytes"] = 0
             if not str(record.get("status", "")).startswith("complete"):
                 forms_capture_status = "incomplete"
-                issues.append(f"form {key} capture incomplete: {record.get('status')} ({'; '.join(record.get('notes', []))})")
+                detail = record.get("error") or "; ".join(record.get("notes", []))
+                issues.append(f"form {key} capture incomplete: {record.get('status')} ({detail})")
             sources.append(record)
             # Rewrite with final path/hash fields, which are not known until saved.
             if record.get("path"):
