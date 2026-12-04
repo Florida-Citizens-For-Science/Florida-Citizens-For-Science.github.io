@@ -349,6 +349,17 @@
         "description": "The review revised the landing-page summaries, opinion draft and social drafts to compare the November 20 proposal first with Florida’s 2008 standards. It preserved prior draft editions and labeled the October-only press brief as historical.",
         "url": "/research/florida-science-standards-review/"
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Event",
+        "name": "Portal, rule notice and reactions checked",
+        "startDate": "2026-12-04",
+        "description": "The December 4 morning check compared the complete portal mirror with October 27 and December 3, documented the SC.6.EN.1.2 example discrepancy, and added an FDOE presentation and attributed education reporting. The rule reference listed the November 20 proposal; the Word download was inaccessible in this run. This is a prepared research check, not a publication or adoption claim.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-comparison-2026-12-04.html"
+      }
     }
   ],
   "dateBasis": "The project author confirms that work began on 2026-10-22. Subsequent research and publication milestones are based on report-stated cutoffs, explicit source-check dates, and dated repository commit history. The timeline does not capture every off-repository activity."

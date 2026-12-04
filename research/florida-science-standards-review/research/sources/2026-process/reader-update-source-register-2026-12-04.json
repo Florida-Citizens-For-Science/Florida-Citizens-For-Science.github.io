@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "Evidence check; these sources are citations and not graph inputs.",
+  "sources": [
+    {
+      "id": "fldoe_assessment_nov26",
+      "issuer": "Florida Department of Education",
+      "title": "FOIL November 2026 Statewide Assessment Updates Presentation",
+      "published": "2026-11",
+      "url": "https://www.fldoe.org/file/7506/foil-ogs-nov26.pdf#page=16",
+      "checked_on": "2026-12-04",
+      "locator": "Official presentation, page 16; intended presentation to the board, not an agenda or vote.",
+      "sha256": null,
+      "redistribution": "Link and bounded summary only",
+      "graph_status": "not indexed"
+    },
+    {
+      "id": "kissel_revised_standards_20261203",
+      "issuer": "Kayla Kissel",
+      "title": "Florida’s revised science standards bring evolution back into focus",
+      "published": "2026-12-03",
+      "url": "https://www.cfpublic.org/education/2026-12-03/floridas-revised-science-standards-bring-evolution-back-into-focus",
+      "checked_on": "2026-12-04",
+      "locator": "Central Florida Public Media reporting; the complete October exchange was not independently retrieved.",
+      "sha256": null,
+      "redistribution": "Link and bounded summary only",
+      "graph_status": "not indexed"
+    },
+    {
+      "id": "wusf_wlrn_syndication_20261203",
+      "issuer": "Natalie La Roche Pietri",
+      "title": "Theory of evolution included in revised proposal for school science standards",
+      "published": "2026-12-03",
+      "url": "https://www.wusf.org/education/2026-12-03/theory-of-evolution-included-revised-proposal-school-science-standards",
+      "checked_on": "2026-12-04",
+      "locator": "WUSF copy of December 2 WLRN reporting, not an independent event.",
+      "sha256": null,
+      "redistribution": "Link and bounded summary only",
+      "graph_status": "not indexed"
+    }
+  ]
+}
