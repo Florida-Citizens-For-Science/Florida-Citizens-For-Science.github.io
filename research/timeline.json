@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Florida Science Standards Review Work Timeline",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-12",
   "about": "Dated public milestones in the independent review of Florida's proposed 2026 science standards.",
   "itemListElement": [
     {
@@ -381,6 +381,50 @@
         "startDate": "2026-12-04",
         "description": "The evening review added a December 3 opinion on the October 26 scientific-thinking draft and checked the rule notice, board schedule and linked materials. The rule reference still listed the November 20 proposal.",
         "url": "/research/florida-science-standards-review/research/public-notice-and-reactions.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Event",
+        "name": "Rulemaking status and new commentary checked",
+        "startDate": "2026-12-11",
+        "description": "The December 11 source check found Ref-20438 still listing the November 20 proposal with no modified or adopted document and confirmed the science rule amendment on the December 16 board agenda. It added attributed commentary by Paul Cottle and NCSE on John Morales; no fresh document hash comparison was possible.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-comparison-2026-12-11.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Event",
+        "name": "Preserved November proposal recovered and checked",
+        "startDate": "2026-12-12",
+        "description": "The November 20 proposed DOCX and December 11 portal snapshots were transferred from Nerdanel and checked against their recorded hashes. The three grade-band PDFs, foreword, K–12 tables, STARS and Table of Edits match their December 5 copies; the last two came from a separate successful capture. The live rule reference still listed the proposal without modified or adopted documents; HTTP 403 prevented a fresh proposed DOCX comparison.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-monitoring-log.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "item": {
+        "@type": "Event",
+        "name": "User-downloaded proposal matched to November source",
+        "startDate": "2026-12-12",
+        "description": "A user-downloaded DOCX supplied after the automated request returned HTTP 403 matched the preserved November 20 proposal byte for byte. The download was retained privately with its hash; HTTP response headers were not independently captured. No adoption is inferred.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-monitoring-log.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "Event",
+        "name": "December 12 snapshot and October wording correction",
+        "startDate": "2026-12-12",
+        "description": "A separate December 12 capture of the three October 26 grade-band PDFs, STARS and Table of Edits matched the December 11 hashes. The review corrected an overbroad statement: the October marine benchmark used evolutionary processes and biological clarifications named evolution. Official October 14 minutes and the December 9 meeting notice were added with their scope.",
+        "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-monitoring-log.html"
       }
     }
   ],
