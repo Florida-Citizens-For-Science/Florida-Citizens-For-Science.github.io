@@ -426,6 +426,18 @@
         "description": "A separate December 12 capture of the three October 26 grade-band PDFs, STARS and Table of Edits matched the December 11 hashes. The review corrected an overbroad statement: the October marine benchmark used evolutionary processes and biological clarifications named evolution. Official October 14 minutes and the December 9 meeting notice were added with their scope.",
         "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-monitoring-log.html"
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "Event",
+        "name": "December 12 standards-monitor update published",
+        "startDate": "2026-12-12",
+        "description": "Commit 3d75dde published the December 12 source checks, the October evolution wording correction, attributed commentary and refreshed participation details. GitHub Pages workflow run 49059473074 succeeded, and the public review homepage returned HTTP 200 with the new source-check notice.",
+        "url": "/research/florida-science-standards-review/",
+        "identifier": "3d75dde"
+      }
     }
   ],
   "dateBasis": "The project author confirms that work began on 2026-10-22. Subsequent research and publication milestones are based on report-stated cutoffs, explicit source-check dates, and dated repository commit history. The timeline does not capture every off-repository activity."
