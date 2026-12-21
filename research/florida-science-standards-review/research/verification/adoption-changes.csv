@@ -1,0 +1,17 @@
+type,page,november_code,adopted_code,locator,proposal_summary,adopted_summary
+substantive,759,SC.912.CB.8.1,SC.912.CB.8.1,Clarification 3,Mitosis eventually produces a new organism.,The zygote is already the first developmental stage of a new organism. Mitosis supports its growth.
+substantive,882,SC.912.HB.8.1,SC.912.HB.8.1,Clarification 3,Fertilization forms a genetically unique zygote.,"Adds a diploid genome, a distinction from maternal tissues, metabolism and growth, and a statement that sex is determined at fertilization."
+substantive,882,SC.912.HB.8.2,SC.912.HB.8.2,Clarification 2,Prenatal stages from fertilization through birth.,"Describes continuous development of the same organism from fertilization, including differentiation and organ formation."
+code,135,SC.4.SP.1.1,SC.4.SP.1.2,Earth’s rotation and revolution,,Same wording
+code,180,SC.1.K.1,SC.K.P.1,Plants parent standard,,Same wording
+code,180,SC.1.K.1.1,SC.K.P.1.1,Plant characteristics,,Same wording
+code,180,SC.1.K.1.2,SC.K.P.1.2,Plant growth,,Same wording
+code,214,SC.K.HB.1.1,SC.K.HB.1.2,Brain and nerves,,Same wording
+code,735–736,SC.912.CB.1.11,SC.912.CB.1.12,Eukaryotic cells,,Same wording
+code,735–736,SC.912.CB.1.12,SC.912.CB.1.13,Cell communication,,Same wording
+code,735–736,SC.912.CB.1.13,SC.912.CB.1.14,Cultures,,Same wording
+technical,192,SC.1.AG.1.2,SC.1.AG.1.2,Clarification 4,Short link label,Adds Life to link label
+technical,194,SC.2.AG.1.2,SC.2.AG.1.2,Clarification 3,Short link label,Adds Life to link label
+technical,197,SC.3.AG.1.4,SC.3.AG.1.4,Clarification 1,Missing colon,Colon added
+technical,cover,,,Footer,January 2027 effective date,Removed
+layout,cover,,,Title,Combined title line,Separate science line

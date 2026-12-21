@@ -2,8 +2,8 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Florida Science Standards Review Work Timeline",
-  "dateModified": "2026-12-12",
-  "about": "Dated public milestones in the independent review of Florida's proposed 2026 science standards.",
+  "dateModified": "2026-12-20",
+  "about": "Dated public milestones in the independent review of Florida's 2026 science standards.",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -401,7 +401,7 @@
         "@type": "Event",
         "name": "Preserved November proposal recovered and checked",
         "startDate": "2026-12-12",
-        "description": "The November 20 proposed DOCX and December 11 portal snapshots were transferred from Nerdanel and checked against their recorded hashes. The three grade-band PDFs, foreword, K–12 tables, STARS and Table of Edits match their December 5 copies; the last two came from a separate successful capture. The live rule reference still listed the proposal without modified or adopted documents; HTTP 403 prevented a fresh proposed DOCX comparison.",
+        "description": "The November 20 proposed DOCX and December 11 portal snapshots were transferred from the original archive and checked against their recorded hashes. The three grade-band PDFs, foreword, K–12 tables, STARS and Table of Edits match their December 5 copies; the last two came from a separate successful capture. The live rule reference still listed the proposal without modified or adopted documents; HTTP 403 prevented a fresh proposed DOCX comparison.",
         "url": "/research/florida-science-standards-review/research/sources/2026-process/portal-monitoring-log.html"
       }
     },
@@ -437,6 +437,50 @@
         "description": "Commit 3d75dde published the December 12 source checks, the October evolution wording correction, attributed commentary and refreshed participation details. GitHub Pages workflow run 49059473074 succeeded, and the public review homepage returned HTTP 200 with the new source-check notice.",
         "url": "/research/florida-science-standards-review/",
         "identifier": "3d75dde"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "Event",
+        "name": "State Board adopts Florida’s B.E.S.T. Science Standards",
+        "startDate": "2026-12-16",
+        "description": "The Department of Education announced adoption and a phased rollout through 2029–30.",
+        "url": "https://www.fldoe.org/newsroom/latest-news/florida-state-board-of-education-adopts-landmark-k-12-science-standards.stml"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "item": {
+        "@type": "Event",
+        "name": "Florida publishes the adopted file and change notice",
+        "startDate": "2026-12-18",
+        "description": "Ref-20438 lists the clean Word file separately from the November proposal. The Register identifies three substantive clarifications and technical edits.",
+        "url": "https://flrules.org/gateway/reference.asp?No=Ref-20438"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "item": {
+        "@type": "Event",
+        "name": "Adoption comparison and teacher investigations prepared",
+        "startDate": "2026-12-19",
+        "description": "The file comparison checks statement wording, codes and supporting text. The teacher guide connects seven investigations to the adopted standards. Editorial review was pending on December 19.",
+        "url": "/research/florida-science-standards-review/research/adoption.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "Event",
+        "name": "Editorial responsibility for the December update clarified",
+        "startDate": "2026-12-20",
+        "description": "The teacher guide, adoption report, press brief and overview now identify Wesley R. Elsberry, Ph.D., as responsible for editorial review and describe how OpenAI Codex assisted.",
+        "url": "/research/florida-science-standards-review/research/authorship-and-acknowledgements.html"
       }
     }
   ],
